@@ -1,0 +1,3 @@
+
+comando para iniciar o mcp fastMcp 
+fastmcp run main.py --transport http --port 8001  
